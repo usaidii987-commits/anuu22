@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A cinematic, interactive red rose that blooms before your eyes." />
+  <title>Bloom — A Cinematic Rose</title>
+
+  <!-- Tailwind CSS v4 (browser build) -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <!-- Custom cinematic styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="scene" id="scene">
+    <!-- Atmospheric background layers -->
+    <div class="sky-layer" id="sky" aria-hidden="true"></div>
+    <div class="particle-layer" id="particles" aria-hidden="true"></div>
+    <div class="fog-layer" id="fog" aria-hidden="true"></div>
+    <div class="light-rays" id="lightRays" aria-hidden="true"></div>
+    <div class="vignette" aria-hidden="true"></div>
+
+    <!-- Intro / call-to-action -->
+    <div class="intro" id="intro">
+      <button class="bloom-btn" id="bloomBtn" type="button" aria-label="Tap to Bloom">
+        <span class="btn-text">🌹 Tap to Bloom 🌹</span>
+      </button>
+    </div>
+
+    <!-- Rose camera / stage -->
+    <div class="camera" id="camera">
+      <div class="rose-stage" id="roseStage">
+        <!-- 3D tilt wrapper -->
+        <div class="rose-tilt" id="roseTilt">
+          <!-- Soft glow behind the bloom -->
+          <div class="lens-glow" aria-hidden="true"></div>
+
+          <div class="rose-group" id="roseGroup">
+            <div class="stem" id="stem"></div>
+            <div class="leaves" id="leaves"></div>
+            <div class="rose-head" id="roseHead"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
